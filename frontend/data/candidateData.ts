@@ -493,7 +493,7 @@ export const candidateData = {
       title: "জয়নুল আবেদীন ফারুকের একটি বার্তা",
       description:
         "আমাদের আসন্ন প্রার্থী থেকে সরাসরি নোয়াখালী-০২ এর জন্য তার ভিশন শুনুন।",
-      url: "https://www.youtube.com/embed/jHZ-Ftw-hVE", // ভিডিও লিঙ্ক আপডেট করুন
+      url: "https://www.youtube.com/embed/5R5AKFjOh2w", // ভিডিও লিঙ্ক আপডেট করুন
       thumbnail: "",
     },
 
