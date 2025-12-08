@@ -368,19 +368,19 @@ export const candidateData = {
       images: [
         {
           id: 1,
-          src: "/zainul/gallery/event.jpg",
+          src: "/zainul/gallery/event1.jpg",
           alt: "Campaign Event",
           category: "Events",
         },
         {
           id: 2,
-          src: "/zainul/gallery/rally.jpg",
+          src: "/zainul/gallery/rally1.jpg",
           alt: "Public Rally",
           category: "Rallies",
         },
         {
           id: 3,
-          src: "/zainul/gallery/engagement1.jpg",
+          src: "/zainul/gallery/engagement3.jpg",
           alt: "Public Engagement",
           category: "Engagement",
         },
@@ -392,9 +392,21 @@ export const candidateData = {
         },
         {
           id: 5,
-          src: "/zainul/gallery/media.jpg",
+          src: "/zainul/gallery/media1.jpg",
           alt: "News Coverage",
           category: "Media",
+        },
+        {
+          id: 6,
+          src: "/zainul/gallery/engagement4.jpg",
+          alt: "Public Engagement",
+          category: "Engagement",
+        },
+        {
+          id: 6,
+          src: "/zainul/gallery/event2.jpg",
+          alt: "Campaign Event",
+          category: "Events",
         },
       ],
     },
@@ -773,19 +785,19 @@ export const candidateData = {
       images: [
         {
           id: 1,
-          src: "/zainul/gallery/event.jpg",
+          src: "/zainul/gallery/event1.jpg",
           alt: "প্রচারণা ইভেন্ট",
           category: "ইভেন্ট",
         },
         {
           id: 2,
-          src: "/zainul/gallery/rally.jpg",
+          src: "/zainul/gallery/rally1.jpg",
           alt: "জনসমাবেশ",
           category: "র‍্যালি",
         },
         {
           id: 3,
-          src: "/zainul/gallery/engagement1.jpg",
+          src: "/zainul/gallery/engagement3.jpg",
           alt: "জনসম্পর্ক",
           category: "এঙ্গেজমেন্ট",
         },
@@ -797,9 +809,21 @@ export const candidateData = {
         },
         {
           id: 5,
-          src: "/zainul/gallery/media.jpg",
+          src: "/zainul/gallery/media1.jpg",
           alt: "সংবাদ কভারেজ",
           category: "মিডিয়া",
+        },
+        {
+          id: 4,
+          src: "/zainul/gallery/engagement4.jpg",
+          alt: "জনসম্পর্ক",
+          category: "এঙ্গেজমেন্ট",
+        },
+        {
+          id: 1,
+          src: "/zainul/gallery/event2.jpg",
+          alt: "প্রচারণা ইভেন্ট",
+          category: "ইভেন্ট",
         },
       ],
     },
